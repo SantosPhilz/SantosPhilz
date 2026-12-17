@@ -1,23 +1,29 @@
-# Philip Ajayi
+# Philip Ajayi | Data Science and Analysis
 
-I work across data science, research analytics, and reproducible data workflows. My portfolio combines general Python, SQL, and R analysis with domain projects in food systems and animal science.
+I turn data into decisions: I build pipelines that check and reconcile the numbers, models that are tested on new data, and dashboards and maps that make the results easy to use. My work spans business performance, marketing, scientific research and programme monitoring. Food systems, agriculture and animal genetics are among the domains where I apply those methods.
 
-## Featured projects
+### Start here
 
-**[Data Analytics Case Studies](https://github.com/SantosPhilz/data-analytics-case-studies)**: three reproducible client-style demonstrations covering an interactive fulfillment dashboard, R survey statistics, and AI response evaluation. All three use synthetic data.
-
-| Project | What it demonstrates |
+| If you want to see… | Open this |
 | --- | --- |
-| [Data Quality Validator](https://github.com/SantosPhilz/data-quality-validator) | Configurable checks for missing values, duplicates, ranges, categories, and cross-field rules, with synthetic examples and tests. |
-| [Multi-Method Estimation](https://github.com/SantosPhilz/multi-method-estimation) | Transparent weighted estimates, missing-method handling, and sensitivity analysis using fabricated data. |
-| [SQL Business Analytics](https://github.com/SantosPhilz/sql-business-analytics) | SQLite queries for revenue, customer value, product contribution, regional ranking, and cohort retention on synthetic data. |
-| [Spanish Retailer Egg Monitor](https://github.com/SantosPhilz/spanish-retailer-egg-scraping-monitor) | A prototype Python monitoring workflow, with sample data and documented limitations. |
-| [Biogas Data Analysis](https://github.com/SantosPhilz/short-biogas-data-analysis-report) | R Markdown analysis and a published report. |
+| **Business intelligence and operational reporting** | [Fulfillment dashboard](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/fulfillment-dashboard.html), [Excel workbook](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/fulfillment-workbook.xlsx) and [Power BI / Tableau measure notes](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/bi-modeling-notes.md) |
+| **Marketing and commercial analytics** | [Campaign performance, attribution, CAC and ROAS](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/marketing-report.md), [SQL business case studies](https://github.com/SantosPhilz/sql-business-analytics) and [market monitoring prototype](https://github.com/SantosPhilz/spanish-retailer-egg-scraping-monitor) |
+| **AI and machine learning** | [LLM rubric and error analysis](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/ai-evaluation-report.md), [rolling demand forecast](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/forecast-report.md) and [product A/B test](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/experiment-report.md) |
+| **Research and statistical analysis** | [Weighted survey and regression](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/survey-report.md), [multi-method estimation](https://github.com/SantosPhilz/multi-method-estimation), [biogas analysis](https://github.com/SantosPhilz/short-biogas-data-analysis-report) and [published phenotypic research](https://doi.org/10.3390/ruminants6040094) |
+| **GIS and visual communication** | [QGIS monitoring map and comparison data](https://github.com/SantosPhilz/data-analytics-case-studies#additional-case-studies-and-workbook), [scientific effect chart](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/effects.svg) and [portfolio website](https://santosphilz.github.io/) |
+| **Bioinformatics and quantitative genomics** | [Genomics and phenomics workflows](https://github.com/SantosPhilz/genomics-phenomics-breeding-analysis), [genetic evaluation](https://github.com/SantosPhilz/principles-genetic-evaluation-analysis) and [dairy breeding simulation](https://github.com/SantosPhilz/breeding-programme-simulation-dairy-cattle) |
+| **Data engineering, automation and quality assurance** | [Configurable data validation](https://github.com/SantosPhilz/data-quality-validator), [Python and Google Sheets refresh](https://github.com/SantosPhilz/data-analytics-case-studies#forecasting-experiments-and-automation) and [research reporting workflow](https://github.com/SantosPhilz/fao-sow-analytics-workflow) |
 
-The first three projects above are portfolio demonstrations built with synthetic data. See each repository for its methods, tests, and limitations.
+### Languages and tools
 
-## Tools and interests
+- **Programming and data:** Python, R, SQL, SQLite, JavaScript and Google Apps Script
+- **BI and reporting:** Excel, Power Query, PivotTables, Power BI, Tableau and Google Sheets
+- **Statistics and machine learning:** survey analysis, regression, experimental design, forecasting, computer vision and model evaluation
+- **Spatial and genomics:** QGIS, Google Earth Engine, spatial joins, marker QC, population structure and genomic prediction
+- **Web and automation:** HTML, CSS, JavaScript, Git/GitHub, JSON APIs, reproducible scripts and automated reporting
 
-Python · SQL · R / R Markdown · data validation · statistical analysis · reproducible research · data visualization
+### Explore the portfolio
 
-Explore the broader portfolio at [santosphilz.github.io](https://santosphilz.github.io/).
+[Data Analysis Samples](https://github.com/SantosPhilz/data-analytics-case-studies) · [Portfolio website](https://santosphilz.github.io/) · [All repositories](https://github.com/SantosPhilz?tab=repositories)
+
+Portfolio samples use synthetic data unless a public source is credited. Published research and original project repositories are linked separately.
