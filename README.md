@@ -14,6 +14,21 @@ I turn data into decisions: I build pipelines that check and reconcile the numbe
 | **Bioinformatics and quantitative genomics** | [Genomics and phenomics workflows](https://github.com/SantosPhilz/genomics-phenomics-breeding-analysis), [genetic evaluation](https://github.com/SantosPhilz/principles-genetic-evaluation-analysis) and [dairy breeding simulation](https://github.com/SantosPhilz/breeding-programme-simulation-dairy-cattle) |
 | **Data engineering, automation and quality assurance** | [Configurable data validation](https://github.com/SantosPhilz/data-quality-validator), [Python and Google Sheets refresh](https://github.com/SantosPhilz/data-analytics-case-studies#forecasting-experiments-and-automation) and [research reporting workflow](https://github.com/SantosPhilz/fao-sow-analytics-workflow) |
 
+### Original projects
+
+These are the repositories already in the portfolio before the new samples and toolkits were added.
+
+- [Data Quality Validator](https://github.com/SantosPhilz/data-quality-validator)
+- [Multi-Method Estimation](https://github.com/SantosPhilz/multi-method-estimation)
+- [SQL Business Analytics](https://github.com/SantosPhilz/sql-business-analytics)
+- [Spanish Retailer Egg Monitor](https://github.com/SantosPhilz/spanish-retailer-egg-scraping-monitor)
+- [Biogas Data Analysis](https://github.com/SantosPhilz/short-biogas-data-analysis-report)
+- [Genomics and Phenomics Breeding Analysis](https://github.com/SantosPhilz/genomics-phenomics-breeding-analysis)
+- [Principles of Genetic Evaluation](https://github.com/SantosPhilz/principles-genetic-evaluation-analysis)
+- [Dairy Cattle Breeding Programme Simulation](https://github.com/SantosPhilz/breeding-programme-simulation-dairy-cattle)
+- [Research Reporting Workflow](https://github.com/SantosPhilz/fao-sow-analytics-workflow)
+- [Portfolio website source](https://github.com/SantosPhilz/SantosPhilz.github.io)
+
 ### Languages and tools
 
 - **Programming and data:** Python, R, SQL, SQLite, JavaScript and Google Apps Script
@@ -24,6 +39,6 @@ I turn data into decisions: I build pipelines that check and reconcile the numbe
 
 ### Explore the portfolio
 
-[Data Analysis Samples](https://github.com/SantosPhilz/data-analytics-case-studies) · [Portfolio website](https://santosphilz.github.io/) · [All repositories](https://github.com/SantosPhilz?tab=repositories)
+[Data Analysis Samples](https://github.com/SantosPhilz/data-analytics-case-studies) · [Data Science Toolkits](https://github.com/SantosPhilz/data-science-toolkits) · [Portfolio website](https://santosphilz.github.io/) · [All repositories](https://github.com/SantosPhilz?tab=repositories)
 
 Portfolio samples use synthetic data unless a public source is credited. Published research and original project repositories are linked separately.
