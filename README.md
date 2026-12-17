@@ -38,7 +38,7 @@ I turn data into decisions: I build pipelines that check and reconcile the numbe
 | [International indicator reporting](https://github.com/SantosPhilz/fao-sow-analytics-workflow) | Reconciled reported data and prepared tables, figures, and map inputs for technical reporting. |
 | [Published phenotypic research](https://doi.org/10.3390/ruminants6040094) | Co-authored an open-access study of variation in sheep traits and body measurements. |
 
-## Include visual results, not just code
+## Project gallery
 
 [Open the visual results gallery](https://santosphilz.github.io/visual-results.html)
 
