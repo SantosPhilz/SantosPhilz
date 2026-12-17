@@ -2,6 +2,15 @@
 
 I turn data into decisions: I build pipelines that check and reconcile the numbers, models that are tested on new data, and dashboards and maps that make the results easy to use. My work spans business performance, marketing, scientific research, education and training, and programme monitoring. Food systems, agriculture and animal genetics are among the domains where I apply those methods.
 
+## Selected professional and research work
+
+| Project | My contribution |
+| --- | --- |
+| [Market research data automation](https://santosphilz.github.io/#portfolio) | Built workflows to find, validate, and load country-year market data and record its sources. |
+| [AI-assisted breed identification](https://santosphilz.github.io/#portfolio) | Coordinated development and field evaluation, including review of errors and data quality. |
+| [International indicator reporting](https://github.com/SantosPhilz/fao-sow-analytics-workflow) | Reconciled reported data and prepared tables, figures, and map inputs for technical reporting. |
+| [Published phenotypic research](https://doi.org/10.3390/ruminants6040094) | Co-authored an open-access study of variation in sheep traits and body measurements. |
+
 ## Data Science and Analysis
 
 | If you want to see… | Open this |
