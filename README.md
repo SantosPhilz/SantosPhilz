@@ -1,6 +1,6 @@
 # Philip Ajayi
 
-I turn data into decisions: I build pipelines that check and reconcile the numbers, models that are tested on new data, and dashboards and maps that make the results easy to use. My work spans business performance, marketing, scientific research and programme monitoring. Food systems, agriculture and animal genetics are among the domains where I apply those methods.
+I turn data into decisions: I build pipelines that check and reconcile the numbers, models that are tested on new data, and dashboards and maps that make the results easy to use. My work spans business performance, marketing, scientific research, education and training, and programme monitoring. Food systems, agriculture and animal genetics are among the domains where I apply those methods.
 
 ## Data Science and Analysis
 
