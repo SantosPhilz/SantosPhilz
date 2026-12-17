@@ -4,6 +4,8 @@ I work across data science, research analytics, and reproducible data workflows.
 
 ## Featured projects
 
+**[Data Analytics Case Studies](https://github.com/SantosPhilz/data-analytics-case-studies)**: three reproducible client-style demonstrations covering an interactive fulfillment dashboard, R survey statistics, and AI response evaluation. All three use synthetic data.
+
 | Project | What it demonstrates |
 | --- | --- |
 | [Data Quality Validator](https://github.com/SantosPhilz/data-quality-validator) | Configurable checks for missing values, duplicates, ranges, categories, and cross-field rules, with synthetic examples and tests. |
