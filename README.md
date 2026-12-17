@@ -4,16 +4,10 @@ I turn data into decisions: I build pipelines that check and reconcile the numbe
 
 ## Technical projects and repositories
 
-### Business intelligence
-
-| Focus area | Projects and resources |
+| Focus area | Projects, contributions and outputs |
 | --- | --- |
-| **Business intelligence and operational reporting** | [Fulfillment dashboard](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/fulfillment-dashboard.html) · [Excel workbook](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/fulfillment-workbook.xlsx) · [Power BI / Tableau measure notes](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/bi-modeling-notes.md) · [Monitoring workbook](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/Monitoring_Sample.xlsx) |
-
-### Data science and analysis
-
-| Focus area | Projects and resources |
-| --- | --- |
+| **Business intelligence: Business intelligence and operational reporting** | [Fulfillment dashboard](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/fulfillment-dashboard.html) · [Excel workbook](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/fulfillment-workbook.xlsx) · [Power BI / Tableau measure notes](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/bi-modeling-notes.md) · [Monitoring workbook](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/Monitoring_Sample.xlsx) |
+| **Data science and analysis** | [Data Analysis Samples](https://github.com/SantosPhilz/data-analytics-case-studies) · [Decision briefs](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/decision-briefs.md) |
 | **Data science projects and reusable code** | [Customer churn prediction](https://github.com/SantosPhilz/data-science-toolkits/blob/main/customer-churn-report.md) · [R statistical toolkit](https://github.com/SantosPhilz/data-science-toolkits/blob/main/r-analytics-report.md) · [interactive monitoring explorer](https://santosphilz.github.io/monitoring-explorer.html) · [Data Science Toolkits](https://github.com/SantosPhilz/data-science-toolkits) |
 | **AI and machine learning** | [LLM rubric and error analysis](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/ai-evaluation-report.md) · [rolling demand forecast](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/forecast-report.md) · [product A/B test](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/experiment-report.md) |
 | **Research and statistical analysis** | [Weighted survey and regression](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/survey-report.md) · [Multi-Method Estimation](https://github.com/SantosPhilz/multi-method-estimation) · [Biogas Data Analysis](https://github.com/SantosPhilz/short-biogas-data-analysis-report) · [published phenotypic research](https://doi.org/10.3390/ruminants6040094) · [Detection probability poster](https://santosphilz.github.io/detection-poster.pdf) · [Chart data](https://santosphilz.github.io/detection-sample.csv) |
@@ -22,31 +16,8 @@ I turn data into decisions: I build pipelines that check and reconcile the numbe
 | **GIS and visual communication** | [QGIS monitoring map and comparison data](https://github.com/SantosPhilz/data-analytics-case-studies#additional-case-studies-and-workbook) · [scientific effect chart](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/effects.svg) · [portfolio website](https://santosphilz.github.io/) · [Portfolio website source](https://github.com/SantosPhilz/SantosPhilz.github.io) |
 | **Bioinformatics and quantitative genomics** | [Genomics and Phenomics Breeding Analysis](https://github.com/SantosPhilz/genomics-phenomics-breeding-analysis) · [Principles of Genetic Evaluation](https://github.com/SantosPhilz/principles-genetic-evaluation-analysis) · [Dairy Cattle Breeding Programme Simulation](https://github.com/SantosPhilz/breeding-programme-simulation-dairy-cattle) |
 | **Data engineering, automation and quality assurance** | [Data Quality Validator](https://github.com/SantosPhilz/data-quality-validator) · [Python and Google Sheets refresh](https://github.com/SantosPhilz/data-analytics-case-studies#forecasting-experiments-and-automation) · [Research Reporting Workflow](https://github.com/SantosPhilz/fao-sow-analytics-workflow) |
-
-### Selected professional and research work
-
-| Project | My contribution |
-| --- | --- |
-| [Market research data automation](https://santosphilz.github.io/#portfolio) | Built workflows to find, validate, and load country-year market data and record its sources. |
-| [AI-assisted breed identification](https://santosphilz.github.io/#portfolio) | Coordinated development and field evaluation, including review of errors and data quality. |
-| [International indicator reporting](https://github.com/SantosPhilz/fao-sow-analytics-workflow) | Reconciled reported data and prepared tables, figures, and map inputs for technical reporting. |
-| [Published phenotypic research](https://doi.org/10.3390/ruminants6040094) | Co-authored an open-access study of variation in sheep traits and body measurements. |
-
-## Project gallery
-
-[Open the visual results gallery](https://santosphilz.github.io/visual-results.html)
-
-| Output | View or download |
-| --- | --- |
-| **Business dashboards** | [Live fulfillment dashboard](https://santosphilz.github.io/fulfillment-dashboard.html) · [Excel workbook](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/fulfillment-workbook.xlsx) |
-| **Scientific visualizations** | [Research poster PDF](https://santosphilz.github.io/detection-poster.pdf) · [Experiment effect chart](https://santosphilz.github.io/onboarding-effects.svg) |
-| **Interactive maps** | [Monitoring map](https://santosphilz.github.io/monitoring-explorer.html) · [Regional heatmap](https://santosphilz.github.io/indicator-heatmap.html) |
-| **Working applications** | [Interactive monitoring explorer](https://santosphilz.github.io/monitoring-explorer.html) · [Dashboard with filters](https://santosphilz.github.io/fulfillment-dashboard.html) |
-| **Analytical reports** | [Decision briefs](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/decision-briefs.md) · [Marker quality analysis](https://santosphilz.github.io/marker-qc-report.html) · [Model evaluation report](https://github.com/SantosPhilz/data-science-toolkits/blob/main/customer-churn-report.md) · [Weighted survey report](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/survey-report.md) |
-| **Technical architecture** | [ETL flow](https://santosphilz.github.io/indicator-etl.svg) · [SQLite schema](https://santosphilz.github.io/sqlite-schema.svg) |
-
-<a href="https://santosphilz.github.io/detection-poster.pdf"><img src="https://santosphilz.github.io/detection-poster.png" alt="Research poster showing how repeat sampling affects detection probability" width="430"></a>
-<a href="https://santosphilz.github.io/indicator-etl.svg"><img src="https://santosphilz.github.io/indicator-etl.svg" alt="Diagram showing JSON input, validation, and report outputs" width="370"></a>
+| **Selected professional and research work** | **[Market research data automation](https://santosphilz.github.io/#portfolio):** Built workflows to find, validate, and load country-year market data and record its sources.<br><br>**[AI-assisted breed identification](https://santosphilz.github.io/#portfolio):** Coordinated development and field evaluation, including review of errors and data quality.<br><br>**[International indicator reporting](https://github.com/SantosPhilz/fao-sow-analytics-workflow):** Reconciled reported data and prepared tables, figures, and map inputs for technical reporting.<br><br>**[Published phenotypic research](https://doi.org/10.3390/ruminants6040094):** Co-authored an open-access study of variation in sheep traits and body measurements. |
+| **Project gallery** | [Open the visual results gallery](https://santosphilz.github.io/visual-results.html)<br><br>**Business dashboards:** [Live fulfillment dashboard](https://santosphilz.github.io/fulfillment-dashboard.html) · [Excel workbook](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/fulfillment-workbook.xlsx)<br>**Scientific visualizations:** [Research poster PDF](https://santosphilz.github.io/detection-poster.pdf) · [Experiment effect chart](https://santosphilz.github.io/onboarding-effects.svg)<br>**Interactive maps:** [Monitoring map](https://santosphilz.github.io/monitoring-explorer.html) · [Regional heatmap](https://santosphilz.github.io/indicator-heatmap.html)<br>**Working applications:** [Interactive monitoring explorer](https://santosphilz.github.io/monitoring-explorer.html) · [Dashboard with filters](https://santosphilz.github.io/fulfillment-dashboard.html)<br>**Analytical reports:** [Decision briefs](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/decision-briefs.md) · [Marker quality analysis](https://santosphilz.github.io/marker-qc-report.html) · [Model evaluation report](https://github.com/SantosPhilz/data-science-toolkits/blob/main/customer-churn-report.md) · [Weighted survey report](https://github.com/SantosPhilz/data-analytics-case-studies/blob/main/survey-report.md)<br>**Technical architecture:** [ETL flow](https://santosphilz.github.io/indicator-etl.svg) · [SQLite schema](https://santosphilz.github.io/sqlite-schema.svg)<br><br><a href="https://santosphilz.github.io/detection-poster.pdf"><img src="https://santosphilz.github.io/detection-poster.png" alt="Research poster showing how repeat sampling affects detection probability" width="145"></a> <a href="https://santosphilz.github.io/indicator-etl.svg"><img src="https://santosphilz.github.io/indicator-etl.svg" alt="Diagram showing JSON input, validation, and report outputs" width="145"></a> |
 
 ### Languages and tools
 
